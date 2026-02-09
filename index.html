@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Rock, Paper, Scissors</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="main">
+      <div class="title">
+        <div class="main-logo">
+          <img src="images/logo.svg" alt="" />
+        </div>
+        <div class="score">
+          <p id="score">Score</p>
+          <p id="score-value">0</p>
+        </div>
+      </div>
+      <!-- ======== Game ============ -->
+      <main class="game">
+        <!-- ---------- Step 1: choose --------- -->
+        <section class="step step-1">
+          <div class="triangle">
+            <img src="./images/bg-triangle.svg" class="bg-triangle" />
+          </div>
+
+          <div class="choice choice--small paper">
+            <img src="./images/icon-paper.svg" />
+          </div>
+
+          <div class="choice choice--small scissor">
+            <img src="./images/icon-scissors.svg" />
+          </div>
+
+          <div class="choice choice--small choice--positioned rock">
+            <img src="./images/icon-rock.svg" />
+          </div>
+        </section>
+
+        <!-- ----------- Step 2: Compare ----------- -->
+        <section class="step step-2">
+          <div class="battle">
+            <div class="side player">
+              <p class="label">YOU PICKED</p>
+              <div class="choice choice--big"></div>
+            </div>
+
+            <div class="result-message">
+              <h2 id="result-text">YOU LOSE</h2>
+              <button id="play-again">PLAY AGAIN</button>
+            </div>
+            <div class="side house">
+              <p class="label">THE HOUSE PICKED</p>
+              <div
+                class="choice choice--big choice--empty"
+                id="house-choice"
+              ></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div class="rules-button">
+        <button class="rules-btn" id="open">RULES</button>
+      </div>
+
+      <!-- ========= Rules ========== -->
+      <div class="rules-container">
+        <div class="rules-title">
+          <h2>Rules</h2>
+          <button class="closed">
+            <img src="./images/icon-close.svg" alt="" />
+          </button>
+        </div>
+        <div class="rule-body">
+          <img src="./images/image-rules.svg" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <!--  -->
+  </body>
+</html>
